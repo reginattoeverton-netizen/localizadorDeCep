@@ -1,0 +1,11 @@
+C:\Users\Aluno\source\repos\appBuscacep\appBuscacep\bin\Debug\appBuscacep.exe.config
+C:\Users\Aluno\source\repos\appBuscacep\appBuscacep\bin\Debug\appBuscacep.exe
+C:\Users\Aluno\source\repos\appBuscacep\appBuscacep\bin\Debug\appBuscacep.pdb
+C:\Users\Aluno\source\repos\appBuscacep\appBuscacep\obj\Debug\appBuscacep.csproj.AssemblyReference.cache
+C:\Users\Aluno\source\repos\appBuscacep\appBuscacep\obj\Debug\appBuscacep.csproj.SuggestedBindingRedirects.cache
+C:\Users\Aluno\source\repos\appBuscacep\appBuscacep\obj\Debug\appBuscacep.frmBuscaCep.resources
+C:\Users\Aluno\source\repos\appBuscacep\appBuscacep\obj\Debug\appBuscacep.Properties.Resources.resources
+C:\Users\Aluno\source\repos\appBuscacep\appBuscacep\obj\Debug\appBuscacep.csproj.GenerateResource.cache
+C:\Users\Aluno\source\repos\appBuscacep\appBuscacep\obj\Debug\appBuscacep.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\source\repos\appBuscacep\appBuscacep\obj\Debug\appBuscacep.exe
+C:\Users\Aluno\source\repos\appBuscacep\appBuscacep\obj\Debug\appBuscacep.pdb
